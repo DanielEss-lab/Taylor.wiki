@@ -9,6 +9,8 @@
 1. Download the zip folder of T.A.Y.L.O.R
 2. Make sure it is in your home directory
 3. Unzip it
+4. Put it wherever you want
+5. Add TSS/bin to the PATH
 
 ## Setup Environmental Variables
 
