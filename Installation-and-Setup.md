@@ -10,8 +10,8 @@
 2. Make sure it is in your home directory
 3. Unzip it
 4. Put it wherever you want
-5. Add TSS/bin to the PATH
+5. Copy the crest executable to your home directory (will be fixed in the future)
 
 ## Setup Environmental Variables
+1. Add TSS/bin to the PATH (in your .bashrc file) (e.g export PATH=$PATH:~/TSS/bin)
 
-## Setup Templates
