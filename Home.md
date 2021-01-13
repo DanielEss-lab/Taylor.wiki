@@ -7,4 +7,4 @@ T.A.Y.L.O.R takes two input files and automates the process of running a crest c
 
 T.A.Y.L.O.R is still in Beta and we are working on improving it and eliminating all bugs. For any bug reports or suggestions contact Dan Ess at dhe@chem.byu.edu.
 
-## Next Step: Installation and Setup[Installation and Setup](github.com/AutoTS/TSS/wiki/Installation_and_setup)
+## Next Step: [Installation and Setup](https://github.com/AutoTS/TSS/wiki/Installation-and-Setup)
