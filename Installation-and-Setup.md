@@ -15,5 +15,5 @@
 ## Setup Environmental Variables
 1. Add TSS/bin to the PATH (in your .bashrc file) (e.g export PATH=$PATH:~/TSS/bin)
 
-[Running Jobs](https://github.com/AutoTS/TSS/wiki/Running-Jobs)
+##[Running Jobs](https://github.com/AutoTS/TSS/wiki/Running-Jobs)
 
